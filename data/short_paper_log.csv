@@ -21,3 +21,5 @@ SALL.MI,MATERIE_PRIME_SHORT,2026-11-24,2026-11-25,40.11999893,2026-11-26,39.3800
 EUS3.MI,LEVA_SHORT,2026-11-23,2026-11-24,104.0,2026-11-27,102.93000031,3,WALKING_2_NEGATIVE_CLOSES,-1.0288,"{""20"": -1.2288, ""30"": -1.3288, ""50"": -1.5288}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 VIXL.MI,LEVA_SHORT,2026-11-25,2026-11-26,1.10800004,2026-11-27,0.82880002,2,ATR_2_STOP,-25.1986,"{""20"": -25.3986, ""30"": -25.4986, ""50"": -25.6986}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 XSPS.MI,LEVA_SHORT,2026-11-20,2026-11-23,5.53200006,2026-11-27,5.36000013,5,ATR_2_STOP,-3.1092,"{""20"": -3.3092, ""30"": -3.4092, ""50"": -3.6092}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
+1MCS.L,LEVA_SHORT,2026-11-20,2026-11-23,3207.0,2026-11-27,3147.0,5,ATR_2_STOP,-1.8709,"{""20"": -2.0709, ""30"": -2.1709, ""50"": -2.3709}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
+SUK1.L,LEVA_SHORT,2026-11-20,2026-11-23,3880.0,2026-11-27,3776.5,5,ATR_2_STOP,-2.6675,"{""20"": -2.8675, ""30"": -2.9675, ""50"": -3.1675}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
