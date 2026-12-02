@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:19:41.434940+00:00",
+  "generated_at": "2026-12-02T18:35:23.774993+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,12 +8,21 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 164,
+  "processed_bars": 96,
   "open_positions": 0,
-  "pending_entries": 0,
+  "pending_entries": 2,
   "closed_trades": 1,
   "open_positions_detail": [],
-  "pending_entries_detail": {},
+  "pending_entries_detail": {
+    "LAGR.MI": {
+      "signal_date": "2026-12-02",
+      "atr": 0.11000562060416624
+    },
+    "LCOR.MI": {
+      "signal_date": "2026-12-02",
+      "atr": 0.021728032355164323
+    }
+  },
   "closed_trades_latest": [
     {
       "ticker": "3TYL.MI",
