@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:03:20.765985+00:00",
+  "generated_at": "2026-12-02T14:01:09.203305+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,7 +9,7 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 79,
+  "processed_bars": 2,
   "open_positions": 4,
   "pending_entries": 1,
   "pending_exits": 0,
