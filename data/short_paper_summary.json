@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:46:16.977849+00:00",
+  "generated_at": "2026-12-02T12:03:20.765985+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,11 +9,11 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 0,
-  "open_positions": 5,
-  "pending_entries": 0,
-  "pending_exits": 1,
-  "closed_trades": 31,
+  "processed_bars": 79,
+  "open_positions": 4,
+  "pending_entries": 1,
+  "pending_exits": 0,
+  "closed_trades": 32,
   "open_positions_detail": [
     {
       "ticker": "EUJP.MI",
@@ -27,17 +27,6 @@
       "walking_false_streak": 0
     },
     {
-      "ticker": "EJP3.MI",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-11-23",
-      "entry_date": "2026-11-24",
-      "entry_price": 4.9704999923706055,
-      "initial_atr": 0.0759059653881596,
-      "stop_price": 4.818688061594286,
-      "holding_sessions": 5,
-      "walking_false_streak": 2
-    },
-    {
       "ticker": "XBJF.DE",
       "category": "LEVA_SHORT",
       "signal_date": "2026-11-23",
@@ -45,7 +34,7 @@
       "entry_price": 35.652000427246094,
       "initial_atr": 0.15473232674729118,
       "stop_price": 35.342535773751514,
-      "holding_sessions": 5,
+      "holding_sessions": 6,
       "walking_false_streak": 0
     },
     {
@@ -56,8 +45,8 @@
       "entry_price": 23.045000076293945,
       "initial_atr": 0.25293683071931994,
       "stop_price": 22.539126414855307,
-      "holding_sessions": 3,
-      "walking_false_streak": 0
+      "holding_sessions": 4,
+      "walking_false_streak": 1
     },
     {
       "ticker": "ECH3.MI",
@@ -67,34 +56,18 @@
       "entry_price": 58.68000030517578,
       "initial_atr": 0.3539274561875899,
       "stop_price": 57.9721453928006,
-      "holding_sessions": 3,
+      "holding_sessions": 4,
       "walking_false_streak": 0
     }
   ],
-  "pending_entries_detail": {},
-  "pending_exits_detail": {
-    "EJP3.MI": "WALKING_2_NEGATIVE_CLOSES"
+  "pending_entries_detail": {
+    "EUUS.MI": {
+      "signal_date": "2026-12-02",
+      "atr": 0.20092164875279783
+    }
   },
+  "pending_exits_detail": {},
   "closed_trades_latest": [
-    {
-      "ticker": "3HCS.MI",
-      "category": "MATERIE_PRIME_SHORT",
-      "signal_date": "2026-11-20",
-      "entry_date": "2026-11-23",
-      "entry_price": 20.55999947,
-      "exit_date": "2026-11-23",
-      "exit_price": 18.72556986,
-      "holding_sessions": 1,
-      "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -8.9223,
-      "net_return_pct_by_cost_bps": {
-        "20": -9.1223,
-        "30": -9.2223,
-        "50": -9.4223
-      },
-      "spread_observed": false,
-      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
-    },
     {
       "ticker": "3SMI.MI",
       "category": "LEVA_SHORT",
@@ -642,6 +615,25 @@
         "20": -1.2971,
         "30": -1.3971,
         "50": -1.5971
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "EJP3.MI",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-11-23",
+      "entry_date": "2026-11-24",
+      "entry_price": 4.97049999,
+      "exit_date": "2026-12-01",
+      "exit_price": 4.99049997,
+      "holding_sessions": 5,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": 0.4024,
+      "net_return_pct_by_cost_bps": {
+        "20": 0.2024,
+        "30": 0.1024,
+        "50": -0.0976
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
