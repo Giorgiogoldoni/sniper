@@ -1,6 +1,6 @@
 {
   "window_start": "2026-10-01",
-  "window_end": "2026-12-02",
+  "window_end": "2026-12-03",
   "universe_count": 26,
   "tickers_with_data": 25,
   "failed_data": [
@@ -49,10 +49,6 @@
       "worst_trade_pct": -11.642,
       "open_or_pending_tickers": [
         {
-          "ticker": "LAGR.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
-        {
           "ticker": "LCOR.MI",
           "reason": "posizione o ingresso ancora aperto a fine finestra"
         }
@@ -67,10 +63,6 @@
       "gross_median_pct": 1.42,
       "worst_trade_pct": -11.642,
       "open_or_pending_tickers": [
-        {
-          "ticker": "LAGR.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
         {
           "ticker": "LCOR.MI",
           "reason": "posizione o ingresso ancora aperto a fine finestra"
