@@ -50,7 +50,7 @@
     "EUS5.MI": "2026-12-03",
     "EUSE.MI": "2026-12-03",
     "EUUS.MI": "2026-12-02",
-    "GBE3.MI": "2026-12-02",
+    "GBE3.MI": "2026-12-03",
     "GBEU.MI": "2026-12-02",
     "GPTS.MI": "2026-12-03",
     "INTS.MI": "2026-12-03",
@@ -754,6 +754,6 @@
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
     }
   ],
-  "updated_at": "2026-12-03T16:11:39.757659+00:00",
+  "updated_at": "2026-12-03T18:21:35.475219+00:00",
   "logged_trades": 32
 }
