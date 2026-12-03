@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:01:09.203305+00:00",
+  "generated_at": "2026-12-03T10:00:37.720794+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,10 +9,10 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 2,
+  "processed_bars": 91,
   "open_positions": 4,
   "pending_entries": 1,
-  "pending_exits": 0,
+  "pending_exits": 1,
   "closed_trades": 32,
   "open_positions_detail": [
     {
@@ -23,7 +23,7 @@
       "entry_price": 27.774999618530273,
       "initial_atr": 0.10755238090908201,
       "stop_price": 27.55989485671211,
-      "holding_sessions": 7,
+      "holding_sessions": 9,
       "walking_false_streak": 0
     },
     {
@@ -34,7 +34,7 @@
       "entry_price": 35.652000427246094,
       "initial_atr": 0.15473232674729118,
       "stop_price": 35.342535773751514,
-      "holding_sessions": 6,
+      "holding_sessions": 7,
       "walking_false_streak": 0
     },
     {
@@ -45,8 +45,8 @@
       "entry_price": 23.045000076293945,
       "initial_atr": 0.25293683071931994,
       "stop_price": 22.539126414855307,
-      "holding_sessions": 4,
-      "walking_false_streak": 1
+      "holding_sessions": 5,
+      "walking_false_streak": 2
     },
     {
       "ticker": "ECH3.MI",
@@ -56,7 +56,7 @@
       "entry_price": 58.68000030517578,
       "initial_atr": 0.3539274561875899,
       "stop_price": 57.9721453928006,
-      "holding_sessions": 4,
+      "holding_sessions": 5,
       "walking_false_streak": 0
     }
   ],
@@ -66,7 +66,9 @@
       "atr": 0.20092164875279783
     }
   },
-  "pending_exits_detail": {},
+  "pending_exits_detail": {
+    "SIMT.MI": "WALKING_2_NEGATIVE_CLOSES"
+  },
   "closed_trades_latest": [
     {
       "ticker": "3SMI.MI",
