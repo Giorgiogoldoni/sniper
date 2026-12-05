@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "last_processed": {
-    "2CAR.MI": "2026-12-03",
+    "2CAR.MI": "2026-12-04",
     "2MCL.L": "2026-12-04",
     "2PAL.MI": "2026-12-04",
     "2TRV.MI": "2026-12-03",
     "2UKL.L": "2026-12-04",
-    "3AAP.MI": "2026-12-03",
+    "3AAP.MI": "2026-12-04",
     "3AMZ.MI": "2026-12-04",
     "3BRL.MI": "2026-12-04",
     "3BTL.MI": "2026-12-04",
-    "3BUL.MI": "2026-12-03",
+    "3BUL.MI": "2026-12-04",
     "3CFL.MI": "2026-12-04",
     "3CON.MI": "2026-12-04",
     "3DEL.MI": "2026-12-04",
-    "3EDF.MI": "2026-12-03",
+    "3EDF.MI": "2026-12-04",
     "3EML.MI": "2026-12-04",
     "3EUL.MI": "2026-12-03",
-    "3FB.MI": "2026-12-03",
+    "3FB.MI": "2026-12-04",
     "3GIL.L": "2026-12-04",
     "3GOL.MI": "2026-12-04",
     "3GOO.MI": "2026-12-04",
@@ -28,7 +28,7 @@
     "3LAP.MI": "2026-12-04",
     "3LCO.MI": "2026-12-04",
     "3LCR.MI": "2026-12-04",
-    "3LFB.MI": "2026-12-03",
+    "3LFB.MI": "2026-12-04",
     "3LMI.MI": "2026-12-04",
     "3LMO.MI": "2026-12-04",
     "3LNV.MI": "2026-12-04",
@@ -37,12 +37,12 @@
     "3LTS.MI": "2026-12-04",
     "3LUB.MI": "2026-12-03",
     "3LZN.MI": "2026-12-04",
-    "3MG7.MI": "2026-12-03",
+    "3MG7.MI": "2026-12-04",
     "3MSF.MI": "2026-12-04",
     "3MST.MI": "2026-12-04",
     "3NFL.MI": "2026-12-04",
     "3NGL.MI": "2026-12-04",
-    "3NIO.MI": "2026-12-03",
+    "3NIO.MI": "2026-12-04",
     "3NVD.MI": "2026-12-04",
     "3OIL.MI": "2026-12-04",
     "3RAC.MI": "2026-12-04",
@@ -51,15 +51,15 @@
     "3SQ.MI": "2026-12-03",
     "3SUL.MI": "2026-12-04",
     "3TSL.MI": "2026-12-04",
-    "3TYL.MI": "2026-12-03",
+    "3TYL.MI": "2026-12-04",
     "3UKL.L": "2026-12-04",
     "3USL.MI": "2026-12-04",
     "3WHL.MI": "2026-12-04",
     "5EUL.MI": "2026-12-04",
     "5ITL.MI": "2026-12-04",
-    "5MIB.MI": "2026-12-03",
+    "5MIB.MI": "2026-12-04",
     "5QQQ.MI": "2026-12-04",
-    "5SPY.MI": "2026-12-03",
+    "5SPY.MI": "2026-12-04",
     "5USL.MI": "2026-12-04",
     "ARM3.MI": "2026-12-04",
     "GPT3.MI": "2026-12-04",
@@ -74,7 +74,7 @@
     "LCOP.MI": "2026-12-04",
     "LCOR.MI": "2026-12-04",
     "LNGA.MI": "2026-12-04",
-    "LNIK.MI": "2026-12-03",
+    "LNIK.MI": "2026-12-04",
     "LOIL.MI": "2026-12-04",
     "LPET.MI": "2026-12-03",
     "LPLA.MI": "2026-12-04",
@@ -89,6 +89,16 @@
     "UNH3.MI": "2026-12-03"
   },
   "positions": {
+    "3EDF.MI": {
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-03",
+      "entry_date": "2026-12-04",
+      "entry_price": 30.3799991607666,
+      "initial_atr": 1.5814526759100833,
+      "stop_price": 27.217093808946434,
+      "holding_sessions": 1,
+      "walking_false_streak": 0
+    },
     "3TSL.MI": {
       "category": "LEVA_LONG",
       "signal_date": "2026-12-03",
@@ -96,16 +106,6 @@
       "entry_price": 6.861000061035156,
       "initial_atr": 0.7319865014295698,
       "stop_price": 5.3970270581760165,
-      "holding_sessions": 1,
-      "walking_false_streak": 0
-    },
-    "LAGR.MI": {
-      "category": "MATERIE_PRIME_LEVA",
-      "signal_date": "2026-12-02",
-      "entry_date": "2026-12-03",
-      "entry_price": 7.309999942779541,
-      "initial_atr": 0.10996430631554303,
-      "stop_price": 7.090071330148455,
       "holding_sessions": 1,
       "walking_false_streak": 0
     },
@@ -121,9 +121,9 @@
     }
   },
   "pending_entries": {
-    "3EDF.MI": {
-      "signal_date": "2026-12-03",
-      "atr": 1.5814526759100833
+    "3BTL.MI": {
+      "signal_date": "2026-12-04",
+      "atr": 1.5083315624222091
     }
   },
   "pending_exits": {},
@@ -838,14 +838,14 @@
       "entry_date": "2026-12-02",
       "entry_price": 1.5474,
       "exit_date": "2026-12-04",
-      "exit_price": 1.53180003,
+      "exit_price": 1.48839998,
       "holding_sessions": 3,
       "exit_reason": "TIME_3_SESSIONS",
-      "gross_return_pct": -1.0081,
+      "gross_return_pct": -3.8128,
       "net_return_pct_by_cost_bps": {
-        "20": -1.2081,
-        "30": -1.3081,
-        "50": -1.5081
+        "20": -4.0128,
+        "30": -4.1128,
+        "50": -4.3128
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
@@ -1687,6 +1687,6 @@
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
     }
   ],
-  "updated_at": "2026-12-04T11:43:14.873739+00:00",
+  "updated_at": "2026-12-05T04:48:23.441221+00:00",
   "logged_trades": 82
 }
