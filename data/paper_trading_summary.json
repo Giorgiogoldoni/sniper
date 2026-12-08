@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:46:57.788248+00:00",
+  "generated_at": "2026-12-08T08:39:40.421928+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,10 +8,10 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 12,
-  "open_positions": 5,
-  "pending_entries": 0,
-  "closed_trades": 1,
+  "processed_bars": 118,
+  "open_positions": 1,
+  "pending_entries": 3,
+  "closed_trades": 5,
   "open_positions_detail": [
     {
       "ticker": "LCOR.MI",
@@ -21,55 +21,24 @@
       "entry_price": 0.8140000104904175,
       "initial_atr": 0.021728032355164323,
       "stop_price": 0.7705439457800889,
-      "holding_sessions": 2,
-      "walking_false_streak": 0
-    },
-    {
-      "ticker": "3LTS.MI",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-03",
-      "entry_date": "2026-12-04",
-      "entry_price": 1.4764000177383423,
-      "initial_atr": 0.14939828308860229,
-      "stop_price": 1.1776034515611378,
-      "holding_sessions": 1,
-      "walking_false_streak": 0
-    },
-    {
-      "ticker": "3TSL.MI",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-03",
-      "entry_date": "2026-12-04",
-      "entry_price": 6.861000061035156,
-      "initial_atr": 0.7319865014295698,
-      "stop_price": 5.3970270581760165,
-      "holding_sessions": 1,
-      "walking_false_streak": 0
-    },
-    {
-      "ticker": "LAGR.MI",
-      "category": "MATERIE_PRIME_LEVA",
-      "signal_date": "2026-12-02",
-      "entry_date": "2026-12-03",
-      "entry_price": 7.309999942779541,
-      "initial_atr": 0.11000562060416624,
-      "stop_price": 7.089988701571208,
-      "holding_sessions": 1,
-      "walking_false_streak": 0
-    },
-    {
-      "ticker": "3EDF.MI",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-03",
-      "entry_date": "2026-12-04",
-      "entry_price": 30.3799991607666,
-      "initial_atr": 1.5814526759100833,
-      "stop_price": 27.217093808946434,
-      "holding_sessions": 1,
-      "walking_false_streak": 0
+      "holding_sessions": 3,
+      "walking_false_streak": 1
     }
   ],
-  "pending_entries_detail": {},
+  "pending_entries_detail": {
+    "2UKL.L": {
+      "signal_date": "2026-12-08",
+      "atr": 609.3255666672815
+    },
+    "3BTL.MI": {
+      "signal_date": "2026-12-07",
+      "atr": 1.4392268475729004
+    },
+    "3BUL.MI": {
+      "signal_date": "2026-12-07",
+      "atr": 0.5389098606411755
+    }
+  },
   "closed_trades_latest": [
     {
       "ticker": "3TYL.MI",
@@ -86,6 +55,82 @@
         "20": 2.5122,
         "30": 2.4122,
         "50": 2.2122
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "3EDF.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-03",
+      "entry_date": "2026-12-04",
+      "entry_price": 30.37999916,
+      "exit_date": "2026-12-08",
+      "exit_price": 29.74500084,
+      "holding_sessions": 3,
+      "exit_reason": "TIME_3_SESSIONS",
+      "gross_return_pct": -2.0902,
+      "net_return_pct_by_cost_bps": {
+        "20": -2.2902,
+        "30": -2.3902,
+        "50": -2.5902
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "3LTS.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-03",
+      "entry_date": "2026-12-04",
+      "entry_price": 1.47640002,
+      "exit_date": "2026-12-07",
+      "exit_price": 1.17760345,
+      "holding_sessions": 2,
+      "exit_reason": "ATR_2_STOP",
+      "gross_return_pct": -20.2382,
+      "net_return_pct_by_cost_bps": {
+        "20": -20.4382,
+        "30": -20.5382,
+        "50": -20.7382
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "3TSL.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-03",
+      "entry_date": "2026-12-04",
+      "entry_price": 6.86100006,
+      "exit_date": "2026-12-07",
+      "exit_price": 5.39702706,
+      "holding_sessions": 2,
+      "exit_reason": "ATR_2_STOP",
+      "gross_return_pct": -21.3376,
+      "net_return_pct_by_cost_bps": {
+        "20": -21.5376,
+        "30": -21.6376,
+        "50": -21.8376
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "LAGR.MI",
+      "category": "MATERIE_PRIME_LEVA",
+      "signal_date": "2026-12-02",
+      "entry_date": "2026-12-03",
+      "entry_price": 7.30999994,
+      "exit_date": "2026-12-07",
+      "exit_price": 7.08799982,
+      "holding_sessions": 3,
+      "exit_reason": "ATR_2_STOP",
+      "gross_return_pct": -3.0369,
+      "net_return_pct_by_cost_bps": {
+        "20": -3.2369,
+        "30": -3.3369,
+        "50": -3.5369
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
