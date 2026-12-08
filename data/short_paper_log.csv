@@ -34,3 +34,4 @@ EJP3.MI,LEVA_SHORT,2026-11-23,2026-11-24,4.97049999,2026-12-01,4.99049997,5,WALK
 ECH3.MI,LEVA_SHORT,2026-11-25,2026-11-26,58.68000031,2026-12-04,56.36000061,7,ATR_2_STOP,-3.9536,"{""20"": -4.1536, ""30"": -4.2536, ""50"": -4.4536}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 EUJP.MI,LEVA_SHORT,2026-11-20,2026-11-23,27.77499962,2026-12-04,27.79000092,10,TIME_MAX_10_SESSIONS,0.054,"{""20"": -0.146, ""30"": -0.246, ""50"": -0.446}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 SIMT.MI,MATERIE_PRIME_SHORT,2026-11-25,2026-11-26,23.04500008,2026-12-03,22.87000084,5,WALKING_2_NEGATIVE_CLOSES,-0.7594,"{""20"": -0.9594, ""30"": -1.0594, ""50"": -1.2594}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
+XBJF.DE,LEVA_SHORT,2026-11-23,2026-11-24,35.65200043,2026-12-07,35.87799835,10,TIME_MAX_10_SESSIONS,0.6339,"{""20"": 0.4339, ""30"": 0.3339, ""50"": 0.1339}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.

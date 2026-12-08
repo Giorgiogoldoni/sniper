@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:17:45.821451+00:00",
+  "generated_at": "2026-12-08T20:08:46.299425+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,23 +9,12 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 0,
-  "open_positions": 2,
-  "pending_entries": 0,
+  "processed_bars": 84,
+  "open_positions": 1,
+  "pending_entries": 2,
   "pending_exits": 0,
-  "closed_trades": 35,
+  "closed_trades": 36,
   "open_positions_detail": [
-    {
-      "ticker": "XBJF.DE",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-11-23",
-      "entry_date": "2026-11-24",
-      "entry_price": 35.652000427246094,
-      "initial_atr": 0.15473232674729118,
-      "stop_price": 35.342535773751514,
-      "holding_sessions": 9,
-      "walking_false_streak": 0
-    },
     {
       "ticker": "EUUS.MI",
       "category": "LEVA_SHORT",
@@ -34,32 +23,22 @@
       "entry_price": 61.5,
       "initial_atr": 0.20092164875279783,
       "stop_price": 61.09815670249441,
-      "holding_sessions": 2,
+      "holding_sessions": 3,
       "walking_false_streak": 0
     }
   ],
-  "pending_entries_detail": {},
+  "pending_entries_detail": {
+    "3SMI.MI": {
+      "signal_date": "2026-12-08",
+      "atr": 1.1334769557574322
+    },
+    "SMST.MI": {
+      "signal_date": "2026-12-08",
+      "atr": 0.5322983259923999
+    }
+  },
   "pending_exits_detail": {},
   "closed_trades_latest": [
-    {
-      "ticker": "5USS.MI",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-11-20",
-      "entry_date": "2026-11-23",
-      "entry_price": 1.83759999,
-      "exit_date": "2026-11-23",
-      "exit_price": 1.64293851,
-      "holding_sessions": 1,
-      "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -10.5932,
-      "net_return_pct_by_cost_bps": {
-        "20": -10.7932,
-        "30": -10.8932,
-        "50": -11.0932
-      },
-      "spread_observed": false,
-      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
-    },
     {
       "ticker": "SMST.MI",
       "category": "LEVA_SHORT",
@@ -607,6 +586,25 @@
         "20": -0.9594,
         "30": -1.0594,
         "50": -1.2594
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "XBJF.DE",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-11-23",
+      "entry_date": "2026-11-24",
+      "entry_price": 35.65200043,
+      "exit_date": "2026-12-07",
+      "exit_price": 35.87799835,
+      "holding_sessions": 10,
+      "exit_reason": "TIME_MAX_10_SESSIONS",
+      "gross_return_pct": 0.6339,
+      "net_return_pct_by_cost_bps": {
+        "20": 0.4339,
+        "30": 0.3339,
+        "50": 0.1339
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
