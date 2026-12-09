@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:40:52.047206+00:00",
+  "generated_at": "2026-12-09T08:02:29.289094+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,9 +8,9 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 4152,
+  "processed_bars": 4201,
   "open_positions": 2,
-  "pending_entries": 2,
+  "pending_entries": 3,
   "closed_trades": 84,
   "open_positions_detail": [
     {
@@ -21,7 +21,7 @@
       "entry_price": 118.0,
       "initial_atr": 1.5083986599913688,
       "stop_price": 114.98320268001726,
-      "holding_sessions": 1,
+      "holding_sessions": 2,
       "walking_false_streak": 0
     },
     {
@@ -32,18 +32,22 @@
       "entry_price": 0.8140000104904175,
       "initial_atr": 0.021728032355164323,
       "stop_price": 0.7705439457800889,
-      "holding_sessions": 3,
-      "walking_false_streak": 1
+      "holding_sessions": 4,
+      "walking_false_streak": 2
     }
   ],
   "pending_entries_detail": {
-    "2UKL.L": {
-      "signal_date": "2026-12-08",
-      "atr": 609.3255666672815
-    },
     "3BUL.MI": {
       "signal_date": "2026-12-07",
-      "atr": 0.5389098606411755
+      "atr": 0.5917668509104277
+    },
+    "3FB.MI": {
+      "signal_date": "2026-12-08",
+      "atr": 0.25356018872590697
+    },
+    "3LFB.MI": {
+      "signal_date": "2026-12-08",
+      "atr": 2.1793979604123135
     }
   },
   "closed_trades_latest": [
