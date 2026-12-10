@@ -4,3 +4,5 @@ ticker,category,signal_date,entry_date,entry_price,exit_date,exit_price,holding_
 3LTS.MI,LEVA_LONG,2026-12-03,2026-12-04,1.47640002,2026-12-07,1.17760345,2,ATR_2_STOP,-20.2382,"{""20"": -20.4382, ""30"": -20.5382, ""50"": -20.7382}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 3TSL.MI,LEVA_LONG,2026-12-03,2026-12-04,6.86100006,2026-12-07,5.39702706,2,ATR_2_STOP,-21.3376,"{""20"": -21.5376, ""30"": -21.6376, ""50"": -21.8376}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 LAGR.MI,MATERIE_PRIME_LEVA,2026-12-02,2026-12-03,7.30999994,2026-12-07,7.08799982,3,ATR_2_STOP,-3.0369,"{""20"": -3.2369, ""30"": -3.3369, ""50"": -3.5369}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
+3BUL.MI,LEVA_LONG,2026-12-07,2026-12-08,73.33000183,2026-12-10,74.34999847,3,TIME_3_SESSIONS,1.391,"{""20"": 1.191, ""30"": 1.091, ""50"": 0.891}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
+LCOR.MI,MATERIE_PRIME_LEVA,2026-12-02,2026-12-03,0.81400001,2026-12-09,0.76999998,4,WALKING_2_NEGATIVE_CLOSES,-5.4054,"{""20"": -5.6054, ""30"": -5.7054, ""50"": -5.9054}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.

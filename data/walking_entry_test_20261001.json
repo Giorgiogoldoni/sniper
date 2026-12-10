@@ -1,6 +1,6 @@
 {
   "window_start": "2026-10-01",
-  "window_end": "2026-12-09",
+  "window_end": "2026-12-10",
   "universe_count": 26,
   "tickers_with_data": 25,
   "failed_data": [
@@ -21,53 +21,39 @@
   },
   "variants": {
     "A_DONCHIAN20": {
-      "trades": 22,
+      "trades": 23,
       "wins": 15,
-      "win_rate_pct": 68.18,
-      "gross_mean_pct": 1.338,
-      "gross_profit_factor": 1.405,
-      "gross_median_pct": 1.474,
+      "win_rate_pct": 65.22,
+      "gross_mean_pct": 1.112,
+      "gross_profit_factor": 1.334,
+      "gross_median_pct": 1.42,
       "worst_trade_pct": -16.925,
       "open_or_pending_tickers": [
         {
           "ticker": "LAGR.MI",
           "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
-        {
-          "ticker": "LCOR.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
         }
       ]
     },
     "B_DONCHIAN20_WALKING": {
-      "trades": 13,
+      "trades": 14,
       "wins": 9,
-      "win_rate_pct": 69.23,
-      "gross_mean_pct": 2.42,
-      "gross_profit_factor": 2.892,
-      "gross_median_pct": 1.42,
+      "win_rate_pct": 64.29,
+      "gross_mean_pct": 1.861,
+      "gross_profit_factor": 2.182,
+      "gross_median_pct": 1.018,
       "worst_trade_pct": -11.642,
-      "open_or_pending_tickers": [
-        {
-          "ticker": "LCOR.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        }
-      ]
+      "open_or_pending_tickers": []
     },
     "C_DONCHIAN10_WALKING": {
-      "trades": 13,
+      "trades": 14,
       "wins": 9,
-      "win_rate_pct": 69.23,
-      "gross_mean_pct": 2.42,
-      "gross_profit_factor": 2.892,
-      "gross_median_pct": 1.42,
+      "win_rate_pct": 64.29,
+      "gross_mean_pct": 1.861,
+      "gross_profit_factor": 2.182,
+      "gross_median_pct": 1.018,
       "worst_trade_pct": -11.642,
-      "open_or_pending_tickers": [
-        {
-          "ticker": "LCOR.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        }
-      ]
+      "open_or_pending_tickers": []
     }
   },
   "trades": [
@@ -253,6 +239,18 @@
     },
     {
       "variant": "A_DONCHIAN20",
+      "ticker": "LCOR.MI",
+      "signal_date": "2026-11-27",
+      "entry_date": "2026-11-30",
+      "entry_price": 0.8008999824523926,
+      "exit_date": "2026-12-09",
+      "exit_price": 0.7699999809265137,
+      "holding_sessions": 7,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -3.8581598455354804
+    },
+    {
+      "variant": "A_DONCHIAN20",
       "ticker": "LNGA.MI",
       "signal_date": "2026-11-19",
       "entry_date": "2026-11-20",
@@ -433,6 +431,18 @@
     },
     {
       "variant": "B_DONCHIAN20_WALKING",
+      "ticker": "LCOR.MI",
+      "signal_date": "2026-12-02",
+      "entry_date": "2026-12-03",
+      "entry_price": 0.8140000104904175,
+      "exit_date": "2026-12-09",
+      "exit_price": 0.7699999809265137,
+      "holding_sessions": 4,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -5.405408967672464
+    },
+    {
+      "variant": "B_DONCHIAN20_WALKING",
       "ticker": "LNGA.MI",
       "signal_date": "2026-11-19",
       "entry_date": "2026-11-20",
@@ -586,6 +596,18 @@
       "holding_sessions": 3,
       "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
       "gross_return_pct": -11.642410783657764
+    },
+    {
+      "variant": "C_DONCHIAN10_WALKING",
+      "ticker": "LCOR.MI",
+      "signal_date": "2026-12-02",
+      "entry_date": "2026-12-03",
+      "entry_price": 0.8140000104904175,
+      "exit_date": "2026-12-09",
+      "exit_price": 0.7699999809265137,
+      "holding_sessions": 4,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -5.405408967672464
     },
     {
       "variant": "C_DONCHIAN10_WALKING",
