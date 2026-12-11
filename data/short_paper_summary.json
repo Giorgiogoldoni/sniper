@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:21:44.802906+00:00",
+  "generated_at": "2026-12-11T01:18:45.908396+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,10 +9,10 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 0,
+  "processed_bars": 95,
   "open_positions": 3,
-  "pending_entries": 0,
-  "pending_exits": 0,
+  "pending_entries": 1,
+  "pending_exits": 1,
   "closed_trades": 36,
   "open_positions_detail": [
     {
@@ -23,8 +23,8 @@
       "entry_price": 61.5,
       "initial_atr": 0.20092164875279783,
       "stop_price": 61.09815670249441,
-      "holding_sessions": 5,
-      "walking_false_streak": 1
+      "holding_sessions": 6,
+      "walking_false_streak": 2
     },
     {
       "ticker": "3SMI.MI",
@@ -34,8 +34,8 @@
       "entry_price": 7.110000133514404,
       "initial_atr": 1.1334769557574322,
       "stop_price": 4.84304622199954,
-      "holding_sessions": 1,
-      "walking_false_streak": 0
+      "holding_sessions": 2,
+      "walking_false_streak": 1
     },
     {
       "ticker": "SMST.MI",
@@ -45,12 +45,19 @@
       "entry_price": 3.4800000190734863,
       "initial_atr": 0.5322983259923999,
       "stop_price": 2.4154033670886865,
-      "holding_sessions": 1,
-      "walking_false_streak": 0
+      "holding_sessions": 2,
+      "walking_false_streak": 1
     }
   ],
-  "pending_entries_detail": {},
-  "pending_exits_detail": {},
+  "pending_entries_detail": {
+    "EUGB.MI": {
+      "signal_date": "2026-12-10",
+      "atr": 0.031696014947826714
+    }
+  },
+  "pending_exits_detail": {
+    "EUUS.MI": "WALKING_2_NEGATIVE_CLOSES"
+  },
   "closed_trades_latest": [
     {
       "ticker": "SMST.MI",
