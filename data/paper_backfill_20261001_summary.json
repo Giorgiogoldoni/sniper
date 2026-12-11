@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:38:37.586275+00:00",
+  "generated_at": "2026-12-11T12:23:46.348267+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,44 +8,46 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 4364,
-  "open_positions": 2,
-  "pending_entries": 2,
-  "closed_trades": 87,
+  "processed_bars": 4458,
+  "open_positions": 3,
+  "pending_entries": 0,
+  "closed_trades": 89,
   "open_positions_detail": [
     {
-      "ticker": "3FB.MI",
+      "ticker": "3BTL.MI",
       "category": "LEVA_LONG",
-      "signal_date": "2026-12-08",
-      "entry_date": "2026-12-09",
-      "entry_price": 3.2755000591278076,
-      "initial_atr": 0.2535593687272098,
-      "stop_price": 2.768381321673388,
+      "signal_date": "2026-12-10",
+      "entry_date": "2026-12-11",
+      "entry_price": 119.72000122070312,
+      "initial_atr": 1.274205719358567,
+      "stop_price": 117.17158978198599,
+      "holding_sessions": 1,
+      "walking_false_streak": 0
+    },
+    {
+      "ticker": "3EDF.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-09",
+      "entry_date": "2026-12-10",
+      "entry_price": 31.540000915527344,
+      "initial_atr": 1.5662414700590168,
+      "stop_price": 28.40751797540931,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
     {
-      "ticker": "3LFB.MI",
+      "ticker": "3GIL.L",
       "category": "LEVA_LONG",
-      "signal_date": "2026-12-08",
-      "entry_date": "2026-12-09",
-      "entry_price": 27.334999084472656,
-      "initial_atr": 2.1793792491199393,
-      "stop_price": 22.976240586232777,
+      "signal_date": "2026-12-10",
+      "entry_date": "2026-12-11",
+      "entry_price": 5995.0,
+      "initial_atr": 108.09713760142866,
+      "stop_price": 5778.805724797143,
       "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
-  "pending_entries_detail": {
-    "3EDF.MI": {
-      "signal_date": "2026-12-09",
-      "atr": 1.5662134967163301
-    },
-    "3GIL.L": {
-      "signal_date": "2026-12-10",
-      "atr": 105.23907171095367
-    }
-  },
+  "pending_entries_detail": {},
   "closed_trades_latest": [
     {
       "ticker": "3TYL.MI",
@@ -453,14 +455,14 @@
       "entry_date": "2026-11-02",
       "entry_price": 130.71000671,
       "exit_date": "2026-11-03",
-      "exit_price": 119.29812785,
+      "exit_price": 119.29338878,
       "holding_sessions": 2,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -8.7307,
+      "gross_return_pct": -8.7343,
       "net_return_pct_by_cost_bps": {
-        "20": -8.9307,
-        "30": -9.0307,
-        "50": -9.2307
+        "20": -8.9343,
+        "30": -9.0343,
+        "50": -9.2343
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."

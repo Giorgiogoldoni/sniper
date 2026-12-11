@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:37:27.372655+00:00",
+  "generated_at": "2026-12-11T12:22:38.232491+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,64 +8,38 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 163,
-  "open_positions": 4,
-  "pending_entries": 2,
-  "closed_trades": 7,
+  "processed_bars": 94,
+  "open_positions": 2,
+  "pending_entries": 1,
+  "closed_trades": 11,
   "open_positions_detail": [
     {
-      "ticker": "3BTL.MI",
+      "ticker": "3EDF.MI",
       "category": "LEVA_LONG",
-      "signal_date": "2026-12-07",
-      "entry_date": "2026-12-08",
-      "entry_price": 118.69999694824219,
-      "initial_atr": 1.4392268475729004,
-      "stop_price": 115.8215432530964,
+      "signal_date": "2026-12-09",
+      "entry_date": "2026-12-10",
+      "entry_price": 31.540000915527344,
+      "initial_atr": 1.5662134967163301,
+      "stop_price": 28.407573922094684,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
     {
-      "ticker": "2UKL.L",
+      "ticker": "3GIL.L",
       "category": "LEVA_LONG",
-      "signal_date": "2026-12-08",
-      "entry_date": "2026-12-09",
-      "entry_price": 35420.0,
-      "initial_atr": 609.3255666672815,
-      "stop_price": 34201.34886666544,
-      "holding_sessions": 2,
-      "walking_false_streak": 0
-    },
-    {
-      "ticker": "3FB.MI",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-08",
-      "entry_date": "2026-12-09",
-      "entry_price": 3.2755000591278076,
-      "initial_atr": 0.25356018872590697,
-      "stop_price": 2.768379681675994,
-      "holding_sessions": 2,
-      "walking_false_streak": 0
-    },
-    {
-      "ticker": "3LFB.MI",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-08",
-      "entry_date": "2026-12-09",
-      "entry_price": 27.334999084472656,
-      "initial_atr": 2.1793979604123135,
-      "stop_price": 22.97620316364803,
+      "signal_date": "2026-12-10",
+      "entry_date": "2026-12-11",
+      "entry_price": 5995.0,
+      "initial_atr": 105.23907171095367,
+      "stop_price": 5784.521856578092,
       "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
   "pending_entries_detail": {
-    "3EDF.MI": {
-      "signal_date": "2026-12-09",
-      "atr": 1.5662134967163301
-    },
-    "3GIL.L": {
-      "signal_date": "2026-12-10",
-      "atr": 105.23907171095367
+    "3BTL.MI": {
+      "signal_date": "2026-12-11",
+      "atr": 1.2189053108329553
     }
   },
   "closed_trades_latest": [
@@ -198,6 +172,82 @@
         "20": -5.6054,
         "30": -5.7054,
         "50": -5.9054
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "2UKL.L",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
+      "entry_price": 35420.0,
+      "exit_date": "2026-12-11",
+      "exit_price": 33265.046875,
+      "holding_sessions": 3,
+      "exit_reason": "ATR_2_STOP",
+      "gross_return_pct": -6.084,
+      "net_return_pct_by_cost_bps": {
+        "20": -6.284,
+        "30": -6.384,
+        "50": -6.584
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "3BTL.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-07",
+      "entry_date": "2026-12-08",
+      "entry_price": 118.69999695,
+      "exit_date": "2026-12-10",
+      "exit_price": 119.30000305,
+      "holding_sessions": 3,
+      "exit_reason": "TIME_3_SESSIONS",
+      "gross_return_pct": 0.5055,
+      "net_return_pct_by_cost_bps": {
+        "20": 0.3055,
+        "30": 0.2055,
+        "50": 0.0055
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "3FB.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
+      "entry_price": 3.27550006,
+      "exit_date": "2026-12-11",
+      "exit_price": 3.34500003,
+      "holding_sessions": 3,
+      "exit_reason": "TIME_3_SESSIONS",
+      "gross_return_pct": 2.1218,
+      "net_return_pct_by_cost_bps": {
+        "20": 1.9218,
+        "30": 1.8218,
+        "50": 1.6218
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "3LFB.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
+      "entry_price": 27.33499908,
+      "exit_date": "2026-12-11",
+      "exit_price": 27.0,
+      "holding_sessions": 3,
+      "exit_reason": "TIME_3_SESSIONS",
+      "gross_return_pct": -1.2255,
+      "net_return_pct_by_cost_bps": {
+        "20": -1.4255,
+        "30": -1.5255,
+        "50": -1.7255
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
