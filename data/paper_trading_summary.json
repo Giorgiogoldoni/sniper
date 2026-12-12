@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:22:38.232491+00:00",
+  "generated_at": "2026-12-12T12:32:04.707313+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,7 +8,7 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 94,
+  "processed_bars": 14,
   "open_positions": 2,
   "pending_entries": 1,
   "closed_trades": 11,
