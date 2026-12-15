@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:33:33.047194+00:00",
+  "generated_at": "2026-12-15T17:06:32.945356+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,46 +8,29 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 4472,
-  "open_positions": 3,
-  "pending_entries": 0,
-  "closed_trades": 89,
+  "processed_bars": 4631,
+  "open_positions": 1,
+  "pending_entries": 1,
+  "closed_trades": 92,
   "open_positions_detail": [
     {
-      "ticker": "3BTL.MI",
+      "ticker": "3TYL.MI",
       "category": "LEVA_LONG",
-      "signal_date": "2026-12-10",
-      "entry_date": "2026-12-11",
-      "entry_price": 119.72000122070312,
-      "initial_atr": 1.274205719358567,
-      "stop_price": 117.17158978198599,
-      "holding_sessions": 1,
-      "walking_false_streak": 0
-    },
-    {
-      "ticker": "3EDF.MI",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-09",
-      "entry_date": "2026-12-10",
-      "entry_price": 31.540000915527344,
-      "initial_atr": 1.5662414700590168,
-      "stop_price": 28.40751797540931,
-      "holding_sessions": 2,
-      "walking_false_streak": 0
-    },
-    {
-      "ticker": "3GIL.L",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-10",
-      "entry_date": "2026-12-11",
-      "entry_price": 5995.0,
-      "initial_atr": 108.09713760142866,
-      "stop_price": 5778.805724797143,
+      "signal_date": "2026-12-14",
+      "entry_date": "2026-12-15",
+      "entry_price": 64.61000061035156,
+      "initial_atr": 0.6076267744958099,
+      "stop_price": 63.39474706135994,
       "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
-  "pending_entries_detail": {},
+  "pending_entries_detail": {
+    "3BUL.MI": {
+      "signal_date": "2026-12-15",
+      "atr": 0.4715285527478235
+    }
+  },
   "closed_trades_latest": [
     {
       "ticker": "3TYL.MI",
@@ -455,14 +438,14 @@
       "entry_date": "2026-11-02",
       "entry_price": 130.71000671,
       "exit_date": "2026-11-03",
-      "exit_price": 119.29338878,
+      "exit_price": 119.29812785,
       "holding_sessions": 2,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -8.7343,
+      "gross_return_pct": -8.7307,
       "net_return_pct_by_cost_bps": {
-        "20": -8.9343,
-        "30": -9.0343,
-        "50": -9.2343
+        "20": -8.9307,
+        "30": -9.0307,
+        "50": -9.2307
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
