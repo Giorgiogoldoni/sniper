@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:20:14.227568+00:00",
+  "generated_at": "2026-12-15T04:43:58.524484+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,131 +9,62 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 0,
+  "processed_bars": 85,
   "open_positions": 3,
-  "pending_entries": 5,
-  "pending_exits": 3,
-  "closed_trades": 36,
+  "pending_entries": 3,
+  "pending_exits": 0,
+  "closed_trades": 39,
   "open_positions_detail": [
     {
-      "ticker": "EUUS.MI",
+      "ticker": "EUGB.MI",
       "category": "LEVA_SHORT",
-      "signal_date": "2026-12-02",
-      "entry_date": "2026-12-03",
-      "entry_price": 61.5,
-      "initial_atr": 0.20092164875279783,
-      "stop_price": 61.09815670249441,
-      "holding_sessions": 6,
-      "walking_false_streak": 2
+      "signal_date": "2026-12-10",
+      "entry_date": "2026-12-11",
+      "entry_price": 55.77000045776367,
+      "initial_atr": 0.031696014947826714,
+      "stop_price": 55.70660842786802,
+      "holding_sessions": 1,
+      "walking_false_streak": 0
     },
     {
-      "ticker": "3SMI.MI",
+      "ticker": "EUS5.MI",
       "category": "LEVA_SHORT",
-      "signal_date": "2026-12-08",
-      "entry_date": "2026-12-09",
-      "entry_price": 7.110000133514404,
-      "initial_atr": 1.1334769557574322,
-      "stop_price": 4.84304622199954,
-      "holding_sessions": 3,
-      "walking_false_streak": 2
+      "signal_date": "2026-12-11",
+      "entry_date": "2026-12-14",
+      "entry_price": 128.97999572753906,
+      "initial_atr": 2.3373907676922756,
+      "stop_price": 124.30521419215451,
+      "holding_sessions": 1,
+      "walking_false_streak": 0
     },
     {
-      "ticker": "SMST.MI",
+      "ticker": "XBJF.DE",
       "category": "LEVA_SHORT",
-      "signal_date": "2026-12-08",
-      "entry_date": "2026-12-09",
-      "entry_price": 3.4800000190734863,
-      "initial_atr": 0.5322983259923999,
-      "stop_price": 2.4154033670886865,
-      "holding_sessions": 3,
-      "walking_false_streak": 2
+      "signal_date": "2026-12-10",
+      "entry_date": "2026-12-11",
+      "entry_price": 36.119998931884766,
+      "initial_atr": 0.1520419477426034,
+      "stop_price": 35.81591503639956,
+      "holding_sessions": 1,
+      "walking_false_streak": 0
     }
   ],
   "pending_entries_detail": {
-    "EUGB.MI": {
-      "signal_date": "2026-12-10",
-      "atr": 0.031696014947826714
-    },
     "EUS3.MI": {
       "signal_date": "2026-12-11",
       "atr": 1.1101626407969447
-    },
-    "EUS5.MI": {
-      "signal_date": "2026-12-11",
-      "atr": 2.3373907676922756
     },
     "SNIK.MI": {
       "signal_date": "2026-12-11",
       "atr": 0.06206048213072619
     },
-    "XBJF.DE": {
-      "signal_date": "2026-12-10",
-      "atr": 0.1520419477426034
+    "3SAP.MI": {
+      "signal_date": "2026-12-14",
+      "atr": 0.04571601979137039
     }
   },
-  "pending_exits_detail": {
-    "EUUS.MI": "WALKING_2_NEGATIVE_CLOSES",
-    "3SMI.MI": "WALKING_2_NEGATIVE_CLOSES",
-    "SMST.MI": "WALKING_2_NEGATIVE_CLOSES"
-  },
+  "pending_exits_detail": {},
   "closed_trades_latest": [
-    {
-      "ticker": "SMST.MI",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-11-20",
-      "entry_date": "2026-11-23",
-      "entry_price": 2.22199988,
-      "exit_date": "2026-11-23",
-      "exit_price": 1.72173095,
-      "holding_sessions": 1,
-      "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -22.5144,
-      "net_return_pct_by_cost_bps": {
-        "20": -22.7144,
-        "30": -22.8144,
-        "50": -23.0144
-      },
-      "spread_observed": false,
-      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
-    },
-    {
-      "ticker": "SNV3.MI",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-11-20",
-      "entry_date": "2026-11-23",
-      "entry_price": 2.93950009,
-      "exit_date": "2026-11-23",
-      "exit_price": 2.36745096,
-      "holding_sessions": 1,
-      "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -19.4608,
-      "net_return_pct_by_cost_bps": {
-        "20": -19.6608,
-        "30": -19.7608,
-        "50": -19.9608
-      },
-      "spread_observed": false,
-      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
-    },
-    {
-      "ticker": "VIXL.MI",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-11-20",
-      "entry_date": "2026-11-23",
-      "entry_price": 1.01499999,
-      "exit_date": "2026-11-23",
-      "exit_price": 0.79872901,
-      "holding_sessions": 1,
-      "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -21.3075,
-      "net_return_pct_by_cost_bps": {
-        "20": -21.5075,
-        "30": -21.6075,
-        "50": -21.8075
-      },
-      "spread_observed": false,
-      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
-    },
     {
       "ticker": "3M7S.MI",
       "category": "LEVA_SHORT",
@@ -643,6 +574,63 @@
         "20": 0.4339,
         "30": 0.3339,
         "50": 0.1339
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "3SMI.MI",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
+      "entry_price": 7.11000013,
+      "exit_date": "2026-12-14",
+      "exit_price": 7.53399992,
+      "holding_sessions": 3,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": 5.9634,
+      "net_return_pct_by_cost_bps": {
+        "20": 5.7634,
+        "30": 5.6634,
+        "50": 5.4634
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "EUUS.MI",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-12-02",
+      "entry_date": "2026-12-03",
+      "entry_price": 61.5,
+      "exit_date": "2026-12-11",
+      "exit_price": 61.83000183,
+      "holding_sessions": 6,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": 0.5366,
+      "net_return_pct_by_cost_bps": {
+        "20": 0.3366,
+        "30": 0.2366,
+        "50": 0.0366
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "SMST.MI",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-12-08",
+      "entry_date": "2026-12-09",
+      "entry_price": 3.48000002,
+      "exit_date": "2026-12-14",
+      "exit_price": 3.78999996,
+      "holding_sessions": 3,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": 8.908,
+      "net_return_pct_by_cost_bps": {
+        "20": 8.708,
+        "30": 8.608,
+        "50": 8.408
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
