@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:05:46.202196+00:00",
+  "generated_at": "2026-12-16T10:20:24.243135+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,22 +8,11 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 159,
+  "processed_bars": 76,
   "open_positions": 2,
   "pending_entries": 1,
-  "closed_trades": 13,
+  "closed_trades": 14,
   "open_positions_detail": [
-    {
-      "ticker": "3BTL.MI",
-      "category": "LEVA_LONG",
-      "signal_date": "2026-12-11",
-      "entry_date": "2026-12-14",
-      "entry_price": 120.5,
-      "initial_atr": 1.2189053108329553,
-      "stop_price": 118.0621893783341,
-      "holding_sessions": 2,
-      "walking_false_streak": 0
-    },
     {
       "ticker": "3TYL.MI",
       "category": "LEVA_LONG",
@@ -32,14 +21,25 @@
       "entry_price": 64.61000061035156,
       "initial_atr": 0.6076267744958099,
       "stop_price": 63.39474706135994,
+      "holding_sessions": 2,
+      "walking_false_streak": 0
+    },
+    {
+      "ticker": "3BUL.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-15",
+      "entry_date": "2026-12-16",
+      "entry_price": 75.68000030517578,
+      "initial_atr": 0.4715285527478235,
+      "stop_price": 74.73694319968014,
       "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
   "pending_entries_detail": {
-    "3BUL.MI": {
-      "signal_date": "2026-12-15",
-      "atr": 0.4715285527478235
+    "3GIL.L": {
+      "signal_date": "2026-12-16",
+      "atr": 102.5033146437324
     }
   },
   "closed_trades_latest": [
@@ -286,6 +286,25 @@
         "20": 3.6365,
         "30": 3.5365,
         "50": 3.3365
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "3BTL.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-11",
+      "entry_date": "2026-12-14",
+      "entry_price": 120.5,
+      "exit_date": "2026-12-16",
+      "exit_price": 121.19999695,
+      "holding_sessions": 3,
+      "exit_reason": "TIME_3_SESSIONS",
+      "gross_return_pct": 0.5809,
+      "net_return_pct_by_cost_bps": {
+        "20": 0.3809,
+        "30": 0.2809,
+        "50": 0.0809
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
