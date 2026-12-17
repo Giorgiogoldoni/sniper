@@ -49,14 +49,14 @@
     "EUS3.MI": "2026-12-17",
     "EUS5.MI": "2026-12-17",
     "EUSE.MI": "2026-12-16",
-    "EUUS.MI": "2026-12-16",
+    "EUUS.MI": "2026-12-17",
     "GBE3.MI": "2026-12-16",
     "GBEU.MI": "2026-12-16",
     "GPTS.MI": "2026-12-17",
     "INTS.MI": "2026-12-17",
     "JPE3.MI": "2026-12-16",
     "JPEU.MI": "2026-12-16",
-    "MAGS.MI": "2026-12-16",
+    "MAGS.MI": "2026-12-17",
     "NOEU.MI": "2026-12-16",
     "QQQS.MI": "2026-12-17",
     "QS5S.MI": "2026-12-16",
@@ -161,7 +161,7 @@
       "entry_price": 62.33000183105469,
       "initial_atr": 0.1799653035039539,
       "stop_price": 61.97007122404678,
-      "holding_sessions": 1,
+      "holding_sessions": 2,
       "walking_false_streak": 0
     },
     "SBRT.MI": {
@@ -1004,6 +1004,6 @@
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
     }
   ],
-  "updated_at": "2026-12-17T14:58:30.276923+00:00",
+  "updated_at": "2026-12-17T16:23:38.339446+00:00",
   "logged_trades": 40
 }
