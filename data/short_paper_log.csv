@@ -38,3 +38,4 @@ XBJF.DE,LEVA_SHORT,2026-11-23,2026-11-24,35.65200043,2026-12-07,35.87799835,10,T
 3SMI.MI,LEVA_SHORT,2026-12-08,2026-12-09,7.11000013,2026-12-14,7.53399992,3,WALKING_2_NEGATIVE_CLOSES,5.9634,"{""20"": 5.7634, ""30"": 5.6634, ""50"": 5.4634}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 EUUS.MI,LEVA_SHORT,2026-12-02,2026-12-03,61.5,2026-12-11,61.83000183,6,WALKING_2_NEGATIVE_CLOSES,0.5366,"{""20"": 0.3366, ""30"": 0.2366, ""50"": 0.0366}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 SMST.MI,LEVA_SHORT,2026-12-08,2026-12-09,3.48000002,2026-12-14,3.78999996,3,WALKING_2_NEGATIVE_CLOSES,8.908,"{""20"": 8.708, ""30"": 8.608, ""50"": 8.408}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
+SNIK.MI,MATERIE_PRIME_SHORT,2026-12-11,2026-12-14,6.48000002,2026-12-16,6.48000002,2,WALKING_2_NEGATIVE_CLOSES,0.0,"{""20"": -0.2, ""30"": -0.3, ""50"": -0.5}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
