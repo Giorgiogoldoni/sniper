@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:49:45.043160+00:00",
+  "generated_at": "2026-12-18T16:08:59.281246+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,7 +9,7 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 78,
+  "processed_bars": 5,
   "open_positions": 11,
   "pending_entries": 0,
   "pending_exits": 0,
@@ -56,7 +56,7 @@
       "entry_price": 1.3794000148773193,
       "initial_atr": 0.04571601979137039,
       "stop_price": 1.2879679752945785,
-      "holding_sessions": 3,
+      "holding_sessions": 4,
       "walking_false_streak": 0
     },
     {
