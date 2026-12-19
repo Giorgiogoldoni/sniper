@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:48:11.180978+00:00",
+  "generated_at": "2026-12-19T02:44:44.846283+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,8 +8,8 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 89,
-  "open_positions": 1,
+  "processed_bars": 86,
+  "open_positions": 3,
   "pending_entries": 2,
   "closed_trades": 16,
   "open_positions_detail": [
@@ -21,18 +21,40 @@
       "entry_price": 6135.0,
       "initial_atr": 102.5033146437324,
       "stop_price": 5929.993370712536,
+      "holding_sessions": 2,
+      "walking_false_streak": 0
+    },
+    {
+      "ticker": "3FB.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "entry_price": 4.050000190734863,
+      "initial_atr": 0.28559764400734955,
+      "stop_price": 3.478804902720164,
+      "holding_sessions": 1,
+      "walking_false_streak": 0
+    },
+    {
+      "ticker": "3LFB.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "entry_price": 34.14500045776367,
+      "initial_atr": 2.311389693935273,
+      "stop_price": 29.522221069893128,
       "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
   "pending_entries_detail": {
-    "3FB.MI": {
-      "signal_date": "2026-12-17",
-      "atr": 0.28559764400734955
+    "3LZN.MI": {
+      "signal_date": "2026-12-18",
+      "atr": 2.3452294106291482
     },
-    "3LFB.MI": {
-      "signal_date": "2026-12-17",
-      "atr": 2.311389693935273
+    "LQQ.MI": {
+      "signal_date": "2026-12-18",
+      "atr": 0.39578455456535677
     }
   },
   "closed_trades_latest": [

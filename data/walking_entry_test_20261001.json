@@ -1,6 +1,6 @@
 {
   "window_start": "2026-10-01",
-  "window_end": "2026-12-18",
+  "window_end": "2026-12-19",
   "universe_count": 26,
   "tickers_with_data": 25,
   "failed_data": [
@@ -28,7 +28,16 @@
       "gross_profit_factor": 1.298,
       "gross_median_pct": 1.204,
       "worst_trade_pct": -16.925,
-      "open_or_pending_tickers": []
+      "open_or_pending_tickers": [
+        {
+          "ticker": "3CFL.MI",
+          "reason": "posizione o ingresso ancora aperto a fine finestra"
+        },
+        {
+          "ticker": "LCFE.MI",
+          "reason": "posizione o ingresso ancora aperto a fine finestra"
+        }
+      ]
     },
     "B_DONCHIAN20_WALKING": {
       "trades": 14,
