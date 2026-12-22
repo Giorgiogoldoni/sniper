@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:46:09.916053+00:00",
+  "generated_at": "2026-12-22T04:21:51.501512+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,9 +8,9 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 4890,
-  "open_positions": 2,
-  "pending_entries": 2,
+  "processed_bars": 4966,
+  "open_positions": 4,
+  "pending_entries": 5,
   "closed_trades": 94,
   "open_positions_detail": [
     {
@@ -19,9 +19,9 @@
       "signal_date": "2026-12-17",
       "entry_date": "2026-12-18",
       "entry_price": 4.050000190734863,
-      "initial_atr": 0.28559715589434476,
-      "stop_price": 3.478805878946174,
-      "holding_sessions": 1,
+      "initial_atr": 0.28559764400734955,
+      "stop_price": 3.478804902720164,
+      "holding_sessions": 2,
       "walking_false_streak": 0
     },
     {
@@ -30,20 +30,54 @@
       "signal_date": "2026-12-17",
       "entry_date": "2026-12-18",
       "entry_price": 34.14500045776367,
-      "initial_atr": 2.3113785558381306,
-      "stop_price": 29.52224334608741,
+      "initial_atr": 2.311389693935273,
+      "stop_price": 29.522221069893128,
+      "holding_sessions": 2,
+      "walking_false_streak": 0
+    },
+    {
+      "ticker": "3LZN.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-18",
+      "entry_date": "2026-12-21",
+      "entry_price": 48.900001525878906,
+      "initial_atr": 2.345095261659598,
+      "stop_price": 44.20981100255971,
+      "holding_sessions": 1,
+      "walking_false_streak": 0
+    },
+    {
+      "ticker": "LQQ.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-18",
+      "entry_date": "2026-12-21",
+      "entry_price": 8.9399995803833,
+      "initial_atr": 0.39492914604650525,
+      "stop_price": 8.15014128829029,
       "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
   "pending_entries_detail": {
-    "3LZN.MI": {
-      "signal_date": "2026-12-18",
-      "atr": 2.3452294106291482
+    "3AMZ.MI": {
+      "signal_date": "2026-12-21",
+      "atr": 0.5195747342551787
     },
-    "LQQ.MI": {
-      "signal_date": "2026-12-18",
-      "atr": 0.39578455456535677
+    "3EDF.MI": {
+      "signal_date": "2026-12-21",
+      "atr": 1.5432015481221986
+    },
+    "3NFL.MI": {
+      "signal_date": "2026-12-21",
+      "atr": 0.9304694953494186
+    },
+    "GPT3.MI": {
+      "signal_date": "2026-12-21",
+      "atr": 5.132871786852819
+    },
+    "LCOC.MI": {
+      "signal_date": "2026-12-21",
+      "atr": 1.2043786828033234
     }
   },
   "closed_trades_latest": [
@@ -453,14 +487,14 @@
       "entry_date": "2026-11-02",
       "entry_price": 130.71000671,
       "exit_date": "2026-11-03",
-      "exit_price": 119.29812785,
+      "exit_price": 119.29338878,
       "holding_sessions": 2,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -8.7307,
+      "gross_return_pct": -8.7343,
       "net_return_pct_by_cost_bps": {
-        "20": -8.9307,
-        "30": -9.0307,
-        "50": -9.2307
+        "20": -8.9343,
+        "30": -9.0343,
+        "50": -9.2343
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
