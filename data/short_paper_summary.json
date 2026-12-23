@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:38:24.789289+00:00",
+  "generated_at": "2026-12-23T15:38:46.935226+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,10 +9,10 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 0,
-  "open_positions": 5,
+  "processed_bars": 88,
+  "open_positions": 6,
   "pending_entries": 1,
-  "pending_exits": 0,
+  "pending_exits": 1,
   "closed_trades": 50,
   "open_positions_detail": [
     {
@@ -23,8 +23,8 @@
       "entry_price": 128.97999572753906,
       "initial_atr": 2.3373907676922756,
       "stop_price": 124.30521419215451,
-      "holding_sessions": 7,
-      "walking_false_streak": 1
+      "holding_sessions": 8,
+      "walking_false_streak": 2
     },
     {
       "ticker": "XBJF.DE",
@@ -34,7 +34,7 @@
       "entry_price": 36.119998931884766,
       "initial_atr": 0.1520419477426034,
       "stop_price": 35.81591503639956,
-      "holding_sessions": 5,
+      "holding_sessions": 6,
       "walking_false_streak": 0
     },
     {
@@ -45,7 +45,7 @@
       "entry_price": 108.56999969482422,
       "initial_atr": 1.1101626407969447,
       "stop_price": 106.34967441323033,
-      "holding_sessions": 6,
+      "holding_sessions": 7,
       "walking_false_streak": 0
     },
     {
@@ -56,7 +56,7 @@
       "entry_price": 62.33000183105469,
       "initial_atr": 0.1799653035039539,
       "stop_price": 61.97007122404678,
-      "holding_sessions": 5,
+      "holding_sessions": 6,
       "walking_false_streak": 0
     },
     {
@@ -67,7 +67,18 @@
       "entry_price": 32.380001068115234,
       "initial_atr": 0.009632879232924158,
       "stop_price": 32.360735309649385,
-      "holding_sessions": 2,
+      "holding_sessions": 3,
+      "walking_false_streak": 0
+    },
+    {
+      "ticker": "UL3S.MI",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-12-21",
+      "entry_date": "2026-12-22",
+      "entry_price": 125.86000061035156,
+      "initial_atr": 1.947788603152021,
+      "stop_price": 121.96442340404752,
+      "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
@@ -77,7 +88,9 @@
       "atr": 0.05746660473058676
     }
   },
-  "pending_exits_detail": {},
+  "pending_exits_detail": {
+    "EUS5.MI": "WALKING_2_NEGATIVE_CLOSES"
+  },
   "closed_trades_latest": [
     {
       "ticker": "VIXL.MI",
