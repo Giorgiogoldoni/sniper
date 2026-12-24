@@ -1,6 +1,6 @@
 {
   "window_start": "2026-10-01",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "universe_count": 26,
   "tickers_with_data": 25,
   "failed_data": [
@@ -53,6 +53,14 @@
       "worst_trade_pct": -11.642,
       "open_or_pending_tickers": [
         {
+          "ticker": "3CFL.MI",
+          "reason": "posizione o ingresso ancora aperto a fine finestra"
+        },
+        {
+          "ticker": "LCFE.MI",
+          "reason": "posizione o ingresso ancora aperto a fine finestra"
+        },
+        {
           "ticker": "LCOC.MI",
           "reason": "posizione o ingresso ancora aperto a fine finestra"
         }
@@ -67,6 +75,14 @@
       "gross_median_pct": 1.018,
       "worst_trade_pct": -11.642,
       "open_or_pending_tickers": [
+        {
+          "ticker": "3CFL.MI",
+          "reason": "posizione o ingresso ancora aperto a fine finestra"
+        },
+        {
+          "ticker": "LCFE.MI",
+          "reason": "posizione o ingresso ancora aperto a fine finestra"
+        },
         {
           "ticker": "LCOC.MI",
           "reason": "posizione o ingresso ancora aperto a fine finestra"
