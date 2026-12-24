@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:27:31.669600+00:00",
+  "generated_at": "2026-12-24T15:33:48.693258+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,9 +9,9 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 0,
-  "open_positions": 6,
-  "pending_entries": 1,
+  "processed_bars": 40,
+  "open_positions": 7,
+  "pending_entries": 0,
   "pending_exits": 1,
   "closed_trades": 50,
   "open_positions_detail": [
@@ -34,7 +34,7 @@
       "entry_price": 36.119998931884766,
       "initial_atr": 0.1520419477426034,
       "stop_price": 35.81591503639956,
-      "holding_sessions": 6,
+      "holding_sessions": 7,
       "walking_false_streak": 0
     },
     {
@@ -67,7 +67,7 @@
       "entry_price": 32.380001068115234,
       "initial_atr": 0.009632879232924158,
       "stop_price": 32.360735309649385,
-      "holding_sessions": 3,
+      "holding_sessions": 4,
       "walking_false_streak": 0
     },
     {
@@ -78,16 +78,22 @@
       "entry_price": 125.86000061035156,
       "initial_atr": 1.947788603152021,
       "stop_price": 121.96442340404752,
+      "holding_sessions": 2,
+      "walking_false_streak": 1
+    },
+    {
+      "ticker": "SNIK.MI",
+      "category": "MATERIE_PRIME_SHORT",
+      "signal_date": "2026-12-22",
+      "entry_date": "2026-12-23",
+      "entry_price": 6.692999839782715,
+      "initial_atr": 0.05746660473058676,
+      "stop_price": 6.578066630321541,
       "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
-  "pending_entries_detail": {
-    "SNIK.MI": {
-      "signal_date": "2026-12-22",
-      "atr": 0.05746660473058676
-    }
-  },
+  "pending_entries_detail": {},
   "pending_exits_detail": {
     "EUS5.MI": "WALKING_2_NEGATIVE_CLOSES"
   },
