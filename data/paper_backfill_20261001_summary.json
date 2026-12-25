@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:47:00.132691+00:00",
+  "generated_at": "2026-12-25T03:29:05.351664+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,7 +8,7 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 5125,
+  "processed_bars": 5146,
   "open_positions": 15,
   "pending_entries": 6,
   "closed_trades": 98,
@@ -21,7 +21,7 @@
       "entry_price": 35.21500015258789,
       "initial_atr": 0.32860798747598524,
       "stop_price": 34.557784177635924,
-      "holding_sessions": 1,
+      "holding_sessions": 2,
       "walking_false_streak": 0
     },
     {
