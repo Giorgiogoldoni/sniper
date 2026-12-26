@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:29:05.351664+00:00",
+  "generated_at": "2026-12-26T03:26:42.670596+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -30,8 +30,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 7.926000118255615,
-      "initial_atr": 0.5195747342551787,
-      "stop_price": 6.8868506497452575,
+      "initial_atr": 0.5195685266963258,
+      "stop_price": 6.886863064862964,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -41,8 +41,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 33.720001220703125,
-      "initial_atr": 1.5432015481221986,
-      "stop_price": 30.63359812445873,
+      "initial_atr": 1.5431860860784152,
+      "stop_price": 30.633629048546293,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -63,8 +63,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 17.618000030517578,
-      "initial_atr": 0.9304694953494186,
-      "stop_price": 15.75706103981874,
+      "initial_atr": 0.9304243498937537,
+      "stop_price": 15.757151330730071,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -74,8 +74,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 36.84000015258789,
-      "initial_atr": 5.659415999191777,
-      "stop_price": 25.521168154204336,
+      "initial_atr": 5.6592463821914745,
+      "stop_price": 25.52150738820494,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -85,8 +85,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 63.18000030517578,
-      "initial_atr": 0.8971382942747945,
-      "stop_price": 61.385723716626195,
+      "initial_atr": 0.8974281320514628,
+      "stop_price": 61.385144041072856,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -107,8 +107,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 33.9900016784668,
-      "initial_atr": 2.675487034606721,
-      "stop_price": 28.639027609253354,
+      "initial_atr": 2.675482360903925,
+      "stop_price": 28.63903695665895,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -198,7 +198,7 @@
     },
     "5MIB.MI": {
       "signal_date": "2026-12-23",
-      "atr": 10.391272355363933
+      "atr": 10.391262590309202
     },
     "LCFE.MI": {
       "signal_date": "2026-12-23",
@@ -593,14 +593,14 @@
       "entry_date": "2026-11-02",
       "entry_price": 130.71000671,
       "exit_date": "2026-11-03",
-      "exit_price": 119.29338878,
+      "exit_price": 119.29812785,
       "holding_sessions": 2,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -8.7343,
+      "gross_return_pct": -8.7307,
       "net_return_pct_by_cost_bps": {
-        "20": -8.9343,
-        "30": -9.0343,
-        "50": -9.2343
+        "20": -8.9307,
+        "30": -9.0307,
+        "50": -9.2307
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."

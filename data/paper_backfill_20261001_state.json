@@ -104,8 +104,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 7.926000118255615,
-      "initial_atr": 0.5195747342551787,
-      "stop_price": 6.8868506497452575,
+      "initial_atr": 0.5195685266963258,
+      "stop_price": 6.886863064862964,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -114,8 +114,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 33.720001220703125,
-      "initial_atr": 1.5432015481221986,
-      "stop_price": 30.63359812445873,
+      "initial_atr": 1.5431860860784152,
+      "stop_price": 30.633629048546293,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -134,8 +134,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 17.618000030517578,
-      "initial_atr": 0.9304694953494186,
-      "stop_price": 15.75706103981874,
+      "initial_atr": 0.9304243498937537,
+      "stop_price": 15.757151330730071,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -144,8 +144,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 36.84000015258789,
-      "initial_atr": 5.659415999191777,
-      "stop_price": 25.521168154204336,
+      "initial_atr": 5.6592463821914745,
+      "stop_price": 25.52150738820494,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -154,8 +154,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 63.18000030517578,
-      "initial_atr": 0.8971382942747945,
-      "stop_price": 61.385723716626195,
+      "initial_atr": 0.8974281320514628,
+      "stop_price": 61.385144041072856,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -174,8 +174,8 @@
       "signal_date": "2026-12-21",
       "entry_date": "2026-12-22",
       "entry_price": 33.9900016784668,
-      "initial_atr": 2.675487034606721,
-      "stop_price": 28.639027609253354,
+      "initial_atr": 2.675482360903925,
+      "stop_price": 28.63903695665895,
       "holding_sessions": 2,
       "walking_false_streak": 0
     },
@@ -259,7 +259,7 @@
     },
     "5MIB.MI": {
       "signal_date": "2026-12-23",
-      "atr": 10.391272355363933
+      "atr": 10.391262590309202
     },
     "LCFE.MI": {
       "signal_date": "2026-12-23",
@@ -313,14 +313,14 @@
       "entry_date": "2026-11-05",
       "entry_price": 28560.0,
       "exit_date": "2026-11-09",
-      "exit_price": 27503.15073593,
+      "exit_price": 27503.15834195,
       "holding_sessions": 3,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -3.7005,
+      "gross_return_pct": -3.7004,
       "net_return_pct_by_cost_bps": {
-        "20": -3.9005,
-        "30": -4.0005,
-        "50": -4.2005
+        "20": -3.9004,
+        "30": -4.0004,
+        "50": -4.2004
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
@@ -617,7 +617,7 @@
       "entry_date": "2026-12-16",
       "entry_price": 75.68000031,
       "exit_date": "2026-12-17",
-      "exit_price": 74.72694452,
+      "exit_price": 74.72694324,
       "holding_sessions": 2,
       "exit_reason": "ATR_2_STOP",
       "gross_return_pct": -1.2593,
@@ -883,14 +883,14 @@
       "entry_date": "2026-10-07",
       "entry_price": 797.23999023,
       "exit_date": "2026-10-09",
-      "exit_price": 664.98635448,
+      "exit_price": 665.02293574,
       "holding_sessions": 3,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -16.5889,
+      "gross_return_pct": -16.5843,
       "net_return_pct_by_cost_bps": {
-        "20": -16.7889,
-        "30": -16.8889,
-        "50": -17.0889
+        "20": -16.7843,
+        "30": -16.8843,
+        "50": -17.0843
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
@@ -1130,14 +1130,14 @@
       "entry_date": "2026-10-23",
       "entry_price": 0.50919998,
       "exit_date": "2026-10-23",
-      "exit_price": 0.49158761,
+      "exit_price": 0.49159438,
       "holding_sessions": 1,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -3.4588,
+      "gross_return_pct": -3.4575,
       "net_return_pct_by_cost_bps": {
-        "20": -3.6588,
-        "30": -3.7588,
-        "50": -3.9588
+        "20": -3.6575,
+        "30": -3.7575,
+        "50": -3.9575
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
@@ -1510,14 +1510,14 @@
       "entry_date": "2026-11-06",
       "entry_price": 62.36999893,
       "exit_date": "2026-11-10",
-      "exit_price": 61.17684591,
+      "exit_price": 61.17107944,
       "holding_sessions": 3,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -1.913,
+      "gross_return_pct": -1.9223,
       "net_return_pct_by_cost_bps": {
-        "20": -2.113,
-        "30": -2.213,
-        "50": -2.413
+        "20": -2.1223,
+        "30": -2.2223,
+        "50": -2.4223
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
@@ -1947,14 +1947,14 @@
       "entry_date": "2026-11-02",
       "entry_price": 130.71000671,
       "exit_date": "2026-11-03",
-      "exit_price": 119.29338878,
+      "exit_price": 119.29812785,
       "holding_sessions": 2,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -8.7343,
+      "gross_return_pct": -8.7307,
       "net_return_pct_by_cost_bps": {
-        "20": -8.9343,
-        "30": -9.0343,
-        "50": -9.2343
+        "20": -8.9307,
+        "30": -9.0307,
+        "50": -9.2307
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
@@ -2131,6 +2131,6 @@
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
     }
   ],
-  "updated_at": "2026-12-25T03:29:05.351664+00:00",
+  "updated_at": "2026-12-26T03:26:42.670596+00:00",
   "logged_trades": 98
 }
