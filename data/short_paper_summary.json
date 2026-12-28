@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:26:44.482805+00:00",
+  "generated_at": "2026-12-28T18:47:23.761940+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,23 +9,12 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 0,
-  "open_positions": 7,
-  "pending_entries": 0,
-  "pending_exits": 1,
-  "closed_trades": 50,
+  "processed_bars": 51,
+  "open_positions": 6,
+  "pending_entries": 1,
+  "pending_exits": 0,
+  "closed_trades": 51,
   "open_positions_detail": [
-    {
-      "ticker": "EUS5.MI",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-12-11",
-      "entry_date": "2026-12-14",
-      "entry_price": 128.97999572753906,
-      "initial_atr": 2.3373907676922756,
-      "stop_price": 124.30521419215451,
-      "holding_sessions": 8,
-      "walking_false_streak": 2
-    },
     {
       "ticker": "XBJF.DE",
       "category": "LEVA_SHORT",
@@ -93,30 +82,14 @@
       "walking_false_streak": 0
     }
   ],
-  "pending_entries_detail": {},
-  "pending_exits_detail": {
-    "EUS5.MI": "WALKING_2_NEGATIVE_CLOSES"
+  "pending_entries_detail": {
+    "SIMT.MI": {
+      "signal_date": "2026-12-28",
+      "atr": 0.15457800241099
+    }
   },
+  "pending_exits_detail": {},
   "closed_trades_latest": [
-    {
-      "ticker": "VIXL.MI",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-11-25",
-      "entry_date": "2026-11-26",
-      "entry_price": 1.10800004,
-      "exit_date": "2026-11-27",
-      "exit_price": 0.82880002,
-      "holding_sessions": 2,
-      "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -25.1986,
-      "net_return_pct_by_cost_bps": {
-        "20": -25.3986,
-        "30": -25.4986,
-        "50": -25.6986
-      },
-      "spread_observed": false,
-      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
-    },
     {
       "ticker": "XSPS.MI",
       "category": "LEVA_SHORT",
@@ -664,6 +637,25 @@
         "20": -13.4598,
         "30": -13.5598,
         "50": -13.7598
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "EUS5.MI",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-12-11",
+      "entry_date": "2026-12-14",
+      "entry_price": 128.97999573,
+      "exit_date": "2026-12-28",
+      "exit_price": 131.3500061,
+      "holding_sessions": 8,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": 1.8375,
+      "net_return_pct_by_cost_bps": {
+        "20": 1.6375,
+        "30": 1.5375,
+        "50": 1.3375
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
