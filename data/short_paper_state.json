@@ -2,7 +2,7 @@
   "schema_version": 1,
   "last_processed": {
     "1GIS.L": "2026-12-29",
-    "1MCS.L": "2026-12-29",
+    "1MCS.L": "2026-12-30",
     "2STR.MI": "2026-12-29",
     "2UKS.L": "2026-12-30",
     "3BAS.MI": "2026-12-30",
@@ -34,7 +34,7 @@
     "5ITS.MI": "2026-12-30",
     "5SIT.MI": "2026-12-29",
     "5TYS.MI": "2026-12-29",
-    "5USS.MI": "2026-12-29",
+    "5USS.MI": "2026-12-30",
     "AUEU.MI": "2026-12-29",
     "CHE3.MI": "2026-12-30",
     "CHEU.MI": "2026-12-29",
@@ -1172,6 +1172,6 @@
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
     }
   ],
-  "updated_at": "2026-12-30T15:55:36.186345+00:00",
+  "updated_at": "2026-12-30T17:33:36.016978+00:00",
   "logged_trades": 52
 }
