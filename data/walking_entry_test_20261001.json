@@ -1,6 +1,6 @@
 {
   "window_start": "2026-10-01",
-  "window_end": "2026-12-29",
+  "window_end": "2026-12-30",
   "universe_count": 26,
   "tickers_with_data": 25,
   "failed_data": [
@@ -39,6 +39,10 @@
         },
         {
           "ticker": "LCOC.MI",
+          "reason": "posizione o ingresso ancora aperto a fine finestra"
+        },
+        {
+          "ticker": "LPLA.MI",
           "reason": "posizione o ingresso ancora aperto a fine finestra"
         }
       ]

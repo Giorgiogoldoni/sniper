@@ -24,3 +24,5 @@ LQQ.MI,LEVA_LONG,2026-12-18,2026-12-21,8.93999958,2026-12-23,8.69499969,3,TIME_3
 3EDF.MI,LEVA_LONG,2026-12-21,2026-12-22,33.72000122,2026-12-28,35.11000061,3,TIME_3_SESSIONS,4.1222,"{""20"": 3.9222, ""30"": 3.8222, ""50"": 3.6222}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 3NFL.MI,LEVA_LONG,2026-12-21,2026-12-22,17.61800003,2026-12-28,18.1779995,3,TIME_3_SESSIONS,3.1786,"{""20"": 2.9786, ""30"": 2.8786, ""50"": 2.6786}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
 GPT3.MI,LEVA_LONG,2026-12-21,2026-12-22,66.19000244,2026-12-28,66.16000366,3,TIME_3_SESSIONS,-0.0453,"{""20"": -0.2453, ""30"": -0.3453, ""50"": -0.5453}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
+2TRV.MI,LEVA_LONG,2026-12-21,2026-12-22,35.21500015,2026-12-28,35.21500015,3,TIME_3_SESSIONS,0.0,"{""20"": -0.2, ""30"": -0.3, ""50"": -0.5}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
+3ITL.MI,LEVA_LONG,2026-12-22,2026-12-23,516.9699707,2026-12-29,535.73999023,3,TIME_3_SESSIONS,3.6308,"{""20"": 3.4308, ""30"": 3.3308, ""50"": 3.1308}",False,Bid/ask non disponibile: costi solo ipotesi round-trip.
