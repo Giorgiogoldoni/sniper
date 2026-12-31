@@ -1,6 +1,6 @@
 {
   "window_start": "2026-10-01",
-  "window_end": "2026-12-30",
+  "window_end": "2026-12-31",
   "universe_count": 26,
   "tickers_with_data": 25,
   "failed_data": [
@@ -21,26 +21,14 @@
   },
   "variants": {
     "A_DONCHIAN20": {
-      "trades": 24,
+      "trades": 27,
       "wins": 15,
-      "win_rate_pct": 62.5,
-      "gross_mean_pct": 0.978,
-      "gross_profit_factor": 1.298,
-      "gross_median_pct": 1.204,
+      "win_rate_pct": 55.56,
+      "gross_mean_pct": 0.072,
+      "gross_profit_factor": 1.019,
+      "gross_median_pct": 0.882,
       "worst_trade_pct": -16.925,
       "open_or_pending_tickers": [
-        {
-          "ticker": "3CFL.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
-        {
-          "ticker": "LCFE.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
-        {
-          "ticker": "LCOC.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
         {
           "ticker": "LPLA.MI",
           "reason": "posizione o ingresso ancora aperto a fine finestra"
@@ -48,50 +36,24 @@
       ]
     },
     "B_DONCHIAN20_WALKING": {
-      "trades": 14,
+      "trades": 17,
       "wins": 9,
-      "win_rate_pct": 64.29,
-      "gross_mean_pct": 1.861,
-      "gross_profit_factor": 2.182,
-      "gross_median_pct": 1.018,
-      "worst_trade_pct": -11.642,
-      "open_or_pending_tickers": [
-        {
-          "ticker": "3CFL.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
-        {
-          "ticker": "LCFE.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
-        {
-          "ticker": "LCOC.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        }
-      ]
+      "win_rate_pct": 52.94,
+      "gross_mean_pct": -0.189,
+      "gross_profit_factor": 0.937,
+      "gross_median_pct": 0.244,
+      "worst_trade_pct": -13.647,
+      "open_or_pending_tickers": []
     },
     "C_DONCHIAN10_WALKING": {
-      "trades": 14,
+      "trades": 17,
       "wins": 9,
-      "win_rate_pct": 64.29,
-      "gross_mean_pct": 1.861,
-      "gross_profit_factor": 2.182,
-      "gross_median_pct": 1.018,
-      "worst_trade_pct": -11.642,
-      "open_or_pending_tickers": [
-        {
-          "ticker": "3CFL.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
-        {
-          "ticker": "LCFE.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        },
-        {
-          "ticker": "LCOC.MI",
-          "reason": "posizione o ingresso ancora aperto a fine finestra"
-        }
-      ]
+      "win_rate_pct": 52.94,
+      "gross_mean_pct": -0.189,
+      "gross_profit_factor": 0.937,
+      "gross_median_pct": 0.244,
+      "worst_trade_pct": -13.647,
+      "open_or_pending_tickers": []
     }
   },
   "trades": [
@@ -166,6 +128,18 @@
       "holding_sessions": 2,
       "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
       "gross_return_pct": 1.9283767979388466
+    },
+    {
+      "variant": "A_DONCHIAN20",
+      "ticker": "3CFL.MI",
+      "signal_date": "2026-12-18",
+      "entry_date": "2026-12-21",
+      "entry_price": 7.659999847412109,
+      "exit_date": "2026-12-30",
+      "exit_price": 7.199999809265137,
+      "holding_sessions": 5,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -6.005222549741706
     },
     {
       "variant": "A_DONCHIAN20",
@@ -289,6 +263,30 @@
     },
     {
       "variant": "A_DONCHIAN20",
+      "ticker": "LCFE.MI",
+      "signal_date": "2026-12-18",
+      "entry_date": "2026-12-21",
+      "entry_price": 2.752000093460083,
+      "exit_date": "2026-12-30",
+      "exit_price": 2.700000047683716,
+      "holding_sessions": 5,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -1.8895364829362271
+    },
+    {
+      "variant": "A_DONCHIAN20",
+      "ticker": "LCOC.MI",
+      "signal_date": "2026-12-21",
+      "entry_date": "2026-12-22",
+      "entry_price": 17.649999618530273,
+      "exit_date": "2026-12-30",
+      "exit_price": 15.241242252923627,
+      "holding_sessions": 5,
+      "exit_reason": "ATR_2_STOP",
+      "gross_return_pct": -13.647350808312508
+    },
+    {
+      "variant": "A_DONCHIAN20",
       "ticker": "LCOR.MI",
       "signal_date": "2026-11-27",
       "entry_date": "2026-11-30",
@@ -409,6 +407,18 @@
     },
     {
       "variant": "B_DONCHIAN20_WALKING",
+      "ticker": "3CFL.MI",
+      "signal_date": "2026-12-23",
+      "entry_date": "2026-12-28",
+      "entry_price": 7.942999839782715,
+      "exit_date": "2026-12-30",
+      "exit_price": 7.199999809265137,
+      "holding_sessions": 2,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -9.354148879573732
+    },
+    {
+      "variant": "B_DONCHIAN20_WALKING",
       "ticker": "3OIL.MI",
       "signal_date": "2026-10-15",
       "entry_date": "2026-10-16",
@@ -478,6 +488,30 @@
       "holding_sessions": 3,
       "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
       "gross_return_pct": -11.642410783657764
+    },
+    {
+      "variant": "B_DONCHIAN20_WALKING",
+      "ticker": "LCFE.MI",
+      "signal_date": "2026-12-23",
+      "entry_date": "2026-12-28",
+      "entry_price": 2.880500078201294,
+      "exit_date": "2026-12-30",
+      "exit_price": 2.700000047683716,
+      "holding_sessions": 2,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -6.266274105789648
+    },
+    {
+      "variant": "B_DONCHIAN20_WALKING",
+      "ticker": "LCOC.MI",
+      "signal_date": "2026-12-21",
+      "entry_date": "2026-12-22",
+      "entry_price": 17.649999618530273,
+      "exit_date": "2026-12-30",
+      "exit_price": 15.241242252923627,
+      "holding_sessions": 5,
+      "exit_reason": "ATR_2_STOP",
+      "gross_return_pct": -13.647350808312508
     },
     {
       "variant": "B_DONCHIAN20_WALKING",
@@ -577,6 +611,18 @@
     },
     {
       "variant": "C_DONCHIAN10_WALKING",
+      "ticker": "3CFL.MI",
+      "signal_date": "2026-12-23",
+      "entry_date": "2026-12-28",
+      "entry_price": 7.942999839782715,
+      "exit_date": "2026-12-30",
+      "exit_price": 7.199999809265137,
+      "holding_sessions": 2,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -9.354148879573732
+    },
+    {
+      "variant": "C_DONCHIAN10_WALKING",
       "ticker": "3OIL.MI",
       "signal_date": "2026-10-15",
       "entry_date": "2026-10-16",
@@ -646,6 +692,30 @@
       "holding_sessions": 3,
       "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
       "gross_return_pct": -11.642410783657764
+    },
+    {
+      "variant": "C_DONCHIAN10_WALKING",
+      "ticker": "LCFE.MI",
+      "signal_date": "2026-12-23",
+      "entry_date": "2026-12-28",
+      "entry_price": 2.880500078201294,
+      "exit_date": "2026-12-30",
+      "exit_price": 2.700000047683716,
+      "holding_sessions": 2,
+      "exit_reason": "WALKING_2_NEGATIVE_CLOSES",
+      "gross_return_pct": -6.266274105789648
+    },
+    {
+      "variant": "C_DONCHIAN10_WALKING",
+      "ticker": "LCOC.MI",
+      "signal_date": "2026-12-21",
+      "entry_date": "2026-12-22",
+      "entry_price": 17.649999618530273,
+      "exit_date": "2026-12-30",
+      "exit_price": 15.241242252923627,
+      "holding_sessions": 5,
+      "exit_reason": "ATR_2_STOP",
+      "gross_return_pct": -13.647350808312508
     },
     {
       "variant": "C_DONCHIAN10_WALKING",
