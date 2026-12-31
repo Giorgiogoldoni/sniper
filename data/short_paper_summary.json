@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:17:56.919796+00:00",
+  "generated_at": "2026-12-31T16:08:40.614676+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "engine": "SNIPER_SHORT_INVERSE_ETP",
   "universe": {
@@ -9,23 +9,12 @@
       "MATERIE_PRIME_SHORT": 18
     }
   },
-  "processed_bars": 0,
-  "open_positions": 8,
+  "processed_bars": 32,
+  "open_positions": 7,
   "pending_entries": 1,
   "pending_exits": 0,
-  "closed_trades": 52,
+  "closed_trades": 53,
   "open_positions_detail": [
-    {
-      "ticker": "XBJF.DE",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-12-10",
-      "entry_date": "2026-12-11",
-      "entry_price": 36.119998931884766,
-      "initial_atr": 0.1520419477426034,
-      "stop_price": 35.81591503639956,
-      "holding_sessions": 9,
-      "walking_false_streak": 0
-    },
     {
       "ticker": "EUUS.MI",
       "category": "LEVA_SHORT",
@@ -45,7 +34,7 @@
       "entry_price": 32.380001068115234,
       "initial_atr": 0.009632879232924158,
       "stop_price": 32.360735309649385,
-      "holding_sessions": 6,
+      "holding_sessions": 7,
       "walking_false_streak": 0
     },
     {
@@ -56,8 +45,8 @@
       "entry_price": 125.86000061035156,
       "initial_atr": 1.947788603152021,
       "stop_price": 121.96442340404752,
-      "holding_sessions": 4,
-      "walking_false_streak": 0
+      "holding_sessions": 5,
+      "walking_false_streak": 1
     },
     {
       "ticker": "SNIK.MI",
@@ -89,7 +78,7 @@
       "entry_price": 23.920000076293945,
       "initial_atr": 0.15457800241099,
       "stop_price": 23.610844071471966,
-      "holding_sessions": 1,
+      "holding_sessions": 2,
       "walking_false_streak": 0
     },
     {
@@ -112,25 +101,6 @@
   },
   "pending_exits_detail": {},
   "closed_trades_latest": [
-    {
-      "ticker": "1MCS.L",
-      "category": "LEVA_SHORT",
-      "signal_date": "2026-11-20",
-      "entry_date": "2026-11-23",
-      "entry_price": 3207.0,
-      "exit_date": "2026-11-27",
-      "exit_price": 3147.0,
-      "holding_sessions": 5,
-      "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -1.8709,
-      "net_return_pct_by_cost_bps": {
-        "20": -2.0709,
-        "30": -2.1709,
-        "50": -2.3709
-      },
-      "spread_observed": false,
-      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
-    },
     {
       "ticker": "SUK1.L",
       "category": "LEVA_SHORT",
@@ -678,6 +648,25 @@
         "20": 4.9948,
         "30": 4.8948,
         "50": 4.6948
+      },
+      "spread_observed": false,
+      "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
+    },
+    {
+      "ticker": "XBJF.DE",
+      "category": "LEVA_SHORT",
+      "signal_date": "2026-12-10",
+      "entry_date": "2026-12-11",
+      "entry_price": 36.11999893,
+      "exit_date": "2026-12-30",
+      "exit_price": 36.76599884,
+      "holding_sessions": 10,
+      "exit_reason": "TIME_MAX_10_SESSIONS",
+      "gross_return_pct": 1.7885,
+      "net_return_pct_by_cost_bps": {
+        "20": 1.5885,
+        "30": 1.4885,
+        "50": 1.2885
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
