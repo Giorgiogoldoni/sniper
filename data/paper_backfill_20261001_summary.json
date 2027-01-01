@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:57:08.068627+00:00",
+  "generated_at": "2027-01-01T04:08:13.892747+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,11 +8,22 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 5392,
-  "open_positions": 2,
-  "pending_entries": 3,
+  "processed_bars": 5409,
+  "open_positions": 3,
+  "pending_entries": 2,
   "closed_trades": 111,
   "open_positions_detail": [
+    {
+      "ticker": "2TRV.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-29",
+      "entry_date": "2026-12-30",
+      "entry_price": 37.224998474121094,
+      "initial_atr": 0.2912562011287237,
+      "stop_price": 36.642486071863644,
+      "holding_sessions": 1,
+      "walking_false_streak": 0
+    },
     {
       "ticker": "3EUL.MI",
       "category": "LEVA_LONG",
@@ -21,7 +32,7 @@
       "entry_price": 28.415000915527344,
       "initial_atr": 0.9863723621663101,
       "stop_price": 26.442256191194723,
-      "holding_sessions": 1,
+      "holding_sessions": 2,
       "walking_false_streak": 0
     },
     {
@@ -37,17 +48,13 @@
     }
   ],
   "pending_entries_detail": {
-    "2TRV.MI": {
-      "signal_date": "2026-12-29",
-      "atr": 0.2912562011287237
-    },
     "3ITL.MI": {
       "signal_date": "2026-12-30",
       "atr": 18.54250440919949
     },
     "3LZN.MI": {
       "signal_date": "2026-12-30",
-      "atr": 1.9131098433680895
+      "atr": 1.9131958395640791
     }
   },
   "closed_trades_latest": [
@@ -438,14 +445,14 @@
       "entry_date": "2026-11-02",
       "entry_price": 130.71000671,
       "exit_date": "2026-11-03",
-      "exit_price": 119.29338878,
+      "exit_price": 119.29812785,
       "holding_sessions": 2,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -8.7343,
+      "gross_return_pct": -8.7307,
       "net_return_pct_by_cost_bps": {
-        "20": -8.9343,
-        "30": -9.0343,
-        "50": -9.2343
+        "20": -8.9307,
+        "30": -9.0307,
+        "50": -9.2307
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."

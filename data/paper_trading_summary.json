@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:55:57.835374+00:00",
+  "generated_at": "2027-01-01T04:06:41.139881+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -8,9 +8,9 @@
       "MATERIE_PRIME_LEVA": 26
     }
   },
-  "processed_bars": 87,
-  "open_positions": 2,
-  "pending_entries": 3,
+  "processed_bars": 17,
+  "open_positions": 3,
+  "pending_entries": 2,
   "closed_trades": 34,
   "open_positions_detail": [
     {
@@ -32,15 +32,22 @@
       "entry_price": 28.415000915527344,
       "initial_atr": 0.9863723621663101,
       "stop_price": 26.442256191194723,
+      "holding_sessions": 2,
+      "walking_false_streak": 0
+    },
+    {
+      "ticker": "2TRV.MI",
+      "category": "LEVA_LONG",
+      "signal_date": "2026-12-29",
+      "entry_date": "2026-12-30",
+      "entry_price": 37.224998474121094,
+      "initial_atr": 0.2912562011287237,
+      "stop_price": 36.642486071863644,
       "holding_sessions": 1,
       "walking_false_streak": 0
     }
   ],
   "pending_entries_detail": {
-    "2TRV.MI": {
-      "signal_date": "2026-12-29",
-      "atr": 0.2912562011287237
-    },
     "3ITL.MI": {
       "signal_date": "2026-12-30",
       "atr": 18.54250440919949
