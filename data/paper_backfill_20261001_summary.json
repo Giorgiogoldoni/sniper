@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:08:13.892747+00:00",
+  "generated_at": "2027-01-02T03:45:43.705569+00:00",
   "mode": "PAPER_ONLY_NO_ORDERS",
   "universe": {
     "total_selected": 99,
@@ -54,7 +54,7 @@
     },
     "3LZN.MI": {
       "signal_date": "2026-12-30",
-      "atr": 1.9131958395640791
+      "atr": 1.9131098433680895
     }
   },
   "closed_trades_latest": [
@@ -445,14 +445,14 @@
       "entry_date": "2026-11-02",
       "entry_price": 130.71000671,
       "exit_date": "2026-11-03",
-      "exit_price": 119.29812785,
+      "exit_price": 119.29338878,
       "holding_sessions": 2,
       "exit_reason": "ATR_2_STOP",
-      "gross_return_pct": -8.7307,
+      "gross_return_pct": -8.7343,
       "net_return_pct_by_cost_bps": {
-        "20": -8.9307,
-        "30": -9.0307,
-        "50": -9.2307
+        "20": -8.9343,
+        "30": -9.0343,
+        "50": -9.2343
       },
       "spread_observed": false,
       "spread_note": "Bid/ask non disponibile: costi solo ipotesi round-trip."
